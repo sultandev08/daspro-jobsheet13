@@ -9,9 +9,9 @@ public class Percobaan1 {
         }
     }
 
-    static int faktorialIteraktif(int n) {
+    static int faktorialIteratif(int n) {
         int faktor = 1;
-        for(int i = n; i >= 1; i--) {
+        for (int i = n; i >= 1; i--) {
             faktor = faktor * i;
         }
         return faktor;
@@ -19,6 +19,6 @@ public class Percobaan1 {
 
     public static void main(String[] args) {
         System.out.println(faktorialRekursif(5));
-        System.out.println(faktorialIteraktif(5));
+        System.out.println(faktorialIteratif(5));
     }
 }
